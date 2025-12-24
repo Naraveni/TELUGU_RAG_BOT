@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+chonkie
+sentence-transformers
+google-cloud-firestore>=2.14.0
